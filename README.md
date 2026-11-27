@@ -2,6 +2,8 @@
 
 A single-page static site. No build step, no dependencies.
 
+Live site: https://richard-haynes-profile.vercel.app
+
 ## Before you deploy — fill these in
 
 Open `index.html` and search for:
